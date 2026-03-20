@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+</head>
+
+<body>
+    <div style="background-color: blanchedalmond; text-align: center;">
+        <h1>Todo List</h1>
+        <p>Nueva Tarea</p>
+        <input style="width: 50%; height: 25px;" type="text" id="nuevaTarea">
+        <button style="height: 30px; background-color: blueviolet; color: aliceblue;" id="agregarTarea">Agregar</button>
+
+        <div style="display: flex; padding: 20px; justify-content: space-around;">
+            <div style=" text-align: left;">
+                <p>Total Tareas :<span id="totalTareas"></span></p>
+                <p>Total Tareas Realizadas : <span id="totalRealizadas"></span></p>
+            </div>
+            <div style="text-align: left;">
+                <div  style="display: flex; gap: 20px; padding-bottom: 15px;">
+                    <span style="width: 20px;">ID</span>
+                    <span style="width: 150px;">Descripción</span>
+                    <span style="width: 80px;">Estado</span>
+                   
+                </div> 
+                <div id="listaTareas"></div>
+
+            </div>
+        </div>
+
+
+
+
+
+
+
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
